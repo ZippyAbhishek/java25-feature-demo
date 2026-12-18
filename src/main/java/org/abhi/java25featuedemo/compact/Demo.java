@@ -7,9 +7,7 @@ int addNumbers(int number1, int number2) {
     return number1 + number2;
 }
 
-Function<String, String> updateOne = str->{
-    return str+addNumbers("999", "12345");
-};
+Function<String, String> updateOne = str-> str+addNumbers("999", "12345");
 
 void main() {
     IO.println("Hello World");
@@ -17,3 +15,4 @@ void main() {
     IO.println(addNumbers("123", "456"));
     IO.println(updateOne.apply("abhishek"));
 }
+
