@@ -14,5 +14,11 @@ void main() {
     IO.println(addNumbers(123, 456));
     IO.println(addNumbers("123", "456"));
     IO.println(updateOne.apply("abhishek"));
+    IO.println(expresrion(2,3,4));
 }
 
+
+
+public int expresrion (int x , int y , int z){
+    return 2*x+2*y+2*z;
+}
