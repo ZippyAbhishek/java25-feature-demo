@@ -1,4 +1,4 @@
-package org.abhi.java25featuedemo.vertual_thread;
+package org.abhi.java25featuedemo.vertual_thread.demo;
 
 
 import java.util.concurrent.ExecutorService;
