@@ -1,0 +1,225 @@
+Classfile /Users/abhishekpandey/workspace/java25-featue-demo/src/main/java/org/abhi/java25featuedemo/alg_data_pattern_match/Address.class
+  Last modified Dec 30, 2026; size 1646 bytes
+  SHA-256 checksum dd9a3b5bd823b523acc802c15ba113db66774741eb4b92093e5030f326f2195c
+  Compiled from "Address.java"
+public final class org.abhi.java25featuedemo.alg_data_pattern_match.Address extends java.lang.Record
+  minor version: 0
+  major version: 69
+  flags: (0x0031) ACC_PUBLIC, ACC_FINAL, ACC_SUPER
+  this_class: #8                          // org/abhi/java25featuedemo/alg_data_pattern_match/Address
+  super_class: #2                         // java/lang/Record
+  interfaces: 0, fields: 4, methods: 8, attributes: 4
+Constant pool:
+   #1 = Methodref          #2.#3          // java/lang/Record."<init>":()V
+   #2 = Class              #4             // java/lang/Record
+   #3 = NameAndType        #5:#6          // "<init>":()V
+   #4 = Utf8               java/lang/Record
+   #5 = Utf8               <init>
+   #6 = Utf8               ()V
+   #7 = Fieldref           #8.#9          // org/abhi/java25featuedemo/alg_data_pattern_match/Address.houseNumber:I
+   #8 = Class              #10            // org/abhi/java25featuedemo/alg_data_pattern_match/Address
+   #9 = NameAndType        #11:#12        // houseNumber:I
+  #10 = Utf8               org/abhi/java25featuedemo/alg_data_pattern_match/Address
+  #11 = Utf8               houseNumber
+  #12 = Utf8               I
+  #13 = Fieldref           #8.#14         // org/abhi/java25featuedemo/alg_data_pattern_match/Address.street:Ljava/lang/String;
+  #14 = NameAndType        #15:#16        // street:Ljava/lang/String;
+  #15 = Utf8               street
+  #16 = Utf8               Ljava/lang/String;
+  #17 = Fieldref           #8.#18         // org/abhi/java25featuedemo/alg_data_pattern_match/Address.city:Ljava/lang/String;
+  #18 = NameAndType        #19:#16        // city:Ljava/lang/String;
+  #19 = Utf8               city
+  #20 = Fieldref           #8.#21         // org/abhi/java25featuedemo/alg_data_pattern_match/Address.country:Ljava/lang/String;
+  #21 = NameAndType        #22:#16        // country:Ljava/lang/String;
+  #22 = Utf8               country
+  #23 = InvokeDynamic      #0:#24         // #0:toString:(Lorg/abhi/java25featuedemo/alg_data_pattern_match/Address;)Ljava/lang/String;
+  #24 = NameAndType        #25:#26        // toString:(Lorg/abhi/java25featuedemo/alg_data_pattern_match/Address;)Ljava/lang/String;
+  #25 = Utf8               toString
+  #26 = Utf8               (Lorg/abhi/java25featuedemo/alg_data_pattern_match/Address;)Ljava/lang/String;
+  #27 = InvokeDynamic      #0:#28         // #0:hashCode:(Lorg/abhi/java25featuedemo/alg_data_pattern_match/Address;)I
+  #28 = NameAndType        #29:#30        // hashCode:(Lorg/abhi/java25featuedemo/alg_data_pattern_match/Address;)I
+  #29 = Utf8               hashCode
+  #30 = Utf8               (Lorg/abhi/java25featuedemo/alg_data_pattern_match/Address;)I
+  #31 = InvokeDynamic      #0:#32         // #0:equals:(Lorg/abhi/java25featuedemo/alg_data_pattern_match/Address;Ljava/lang/Object;)Z
+  #32 = NameAndType        #33:#34        // equals:(Lorg/abhi/java25featuedemo/alg_data_pattern_match/Address;Ljava/lang/Object;)Z
+  #33 = Utf8               equals
+  #34 = Utf8               (Lorg/abhi/java25featuedemo/alg_data_pattern_match/Address;Ljava/lang/Object;)Z
+  #35 = Utf8               (ILjava/lang/String;Ljava/lang/String;Ljava/lang/String;)V
+  #36 = Utf8               Code
+  #37 = Utf8               LineNumberTable
+  #38 = Utf8               MethodParameters
+  #39 = Utf8               ()Ljava/lang/String;
+  #40 = Utf8               ()I
+  #41 = Utf8               (Ljava/lang/Object;)Z
+  #42 = Utf8               SourceFile
+  #43 = Utf8               Address.java
+  #44 = Utf8               Record
+  #45 = Utf8               BootstrapMethods
+  #46 = String             #47            // houseNumber;street;city;country
+  #47 = Utf8               houseNumber;street;city;country
+  #48 = MethodHandle       1:#7           // REF_getField org/abhi/java25featuedemo/alg_data_pattern_match/Address.houseNumber:I
+  #49 = MethodHandle       1:#13          // REF_getField org/abhi/java25featuedemo/alg_data_pattern_match/Address.street:Ljava/lang/String;
+  #50 = MethodHandle       1:#17          // REF_getField org/abhi/java25featuedemo/alg_data_pattern_match/Address.city:Ljava/lang/String;
+  #51 = MethodHandle       1:#20          // REF_getField org/abhi/java25featuedemo/alg_data_pattern_match/Address.country:Ljava/lang/String;
+  #52 = MethodHandle       6:#53          // REF_invokeStatic java/lang/runtime/ObjectMethods.bootstrap:(Ljava/lang/invoke/MethodHandles$Lookup;Ljava/lang/String;Ljava/lang/invoke/TypeDescriptor;Ljava/lang/Class;Ljava/lang/String;[Ljava/lang/invoke/MethodHandle;)Ljava/lang/Object;
+  #53 = Methodref          #54.#55        // java/lang/runtime/ObjectMethods.bootstrap:(Ljava/lang/invoke/MethodHandles$Lookup;Ljava/lang/String;Ljava/lang/invoke/TypeDescriptor;Ljava/lang/Class;Ljava/lang/String;[Ljava/lang/invoke/MethodHandle;)Ljava/lang/Object;
+  #54 = Class              #56            // java/lang/runtime/ObjectMethods
+  #55 = NameAndType        #57:#58        // bootstrap:(Ljava/lang/invoke/MethodHandles$Lookup;Ljava/lang/String;Ljava/lang/invoke/TypeDescriptor;Ljava/lang/Class;Ljava/lang/String;[Ljava/lang/invoke/MethodHandle;)Ljava/lang/Object;
+  #56 = Utf8               java/lang/runtime/ObjectMethods
+  #57 = Utf8               bootstrap
+  #58 = Utf8               (Ljava/lang/invoke/MethodHandles$Lookup;Ljava/lang/String;Ljava/lang/invoke/TypeDescriptor;Ljava/lang/Class;Ljava/lang/String;[Ljava/lang/invoke/MethodHandle;)Ljava/lang/Object;
+  #59 = Utf8               InnerClasses
+  #60 = Class              #61            // java/lang/invoke/MethodHandles$Lookup
+  #61 = Utf8               java/lang/invoke/MethodHandles$Lookup
+  #62 = Class              #63            // java/lang/invoke/MethodHandles
+  #63 = Utf8               java/lang/invoke/MethodHandles
+  #64 = Utf8               Lookup
+{
+  private final int houseNumber;
+    descriptor: I
+    flags: (0x0012) ACC_PRIVATE, ACC_FINAL
+
+  private final java.lang.String street;
+    descriptor: Ljava/lang/String;
+    flags: (0x0012) ACC_PRIVATE, ACC_FINAL
+
+  private final java.lang.String city;
+    descriptor: Ljava/lang/String;
+    flags: (0x0012) ACC_PRIVATE, ACC_FINAL
+
+  private final java.lang.String country;
+    descriptor: Ljava/lang/String;
+    flags: (0x0012) ACC_PRIVATE, ACC_FINAL
+
+  public org.abhi.java25featuedemo.alg_data_pattern_match.Address(int, java.lang.String, java.lang.String, java.lang.String);
+    descriptor: (ILjava/lang/String;Ljava/lang/String;Ljava/lang/String;)V
+    flags: (0x0001) ACC_PUBLIC
+    Code:
+      stack=2, locals=5, args_size=5
+         0: aload_0
+         1: invokespecial #1                  // Method java/lang/Record."<init>":()V
+         4: aload_0
+         5: iload_1
+         6: putfield      #7                  // Field houseNumber:I
+         9: aload_0
+        10: aload_2
+        11: putfield      #13                 // Field street:Ljava/lang/String;
+        14: aload_0
+        15: aload_3
+        16: putfield      #17                 // Field city:Ljava/lang/String;
+        19: aload_0
+        20: aload         4
+        22: putfield      #20                 // Field country:Ljava/lang/String;
+        25: return
+      LineNumberTable:
+        line 3: 0
+    MethodParameters:
+      Name                           Flags
+      houseNumber
+      street
+      city
+      country
+
+  public final java.lang.String toString();
+    descriptor: ()Ljava/lang/String;
+    flags: (0x0011) ACC_PUBLIC, ACC_FINAL
+    Code:
+      stack=1, locals=1, args_size=1
+         0: aload_0
+         1: invokedynamic #23,  0             // InvokeDynamic #0:toString:(Lorg/abhi/java25featuedemo/alg_data_pattern_match/Address;)Ljava/lang/String;
+         6: areturn
+      LineNumberTable:
+        line 3: 0
+
+  public final int hashCode();
+    descriptor: ()I
+    flags: (0x0011) ACC_PUBLIC, ACC_FINAL
+    Code:
+      stack=1, locals=1, args_size=1
+         0: aload_0
+         1: invokedynamic #27,  0             // InvokeDynamic #0:hashCode:(Lorg/abhi/java25featuedemo/alg_data_pattern_match/Address;)I
+         6: ireturn
+      LineNumberTable:
+        line 3: 0
+
+  public final boolean equals(java.lang.Object);
+    descriptor: (Ljava/lang/Object;)Z
+    flags: (0x0011) ACC_PUBLIC, ACC_FINAL
+    Code:
+      stack=2, locals=2, args_size=2
+         0: aload_0
+         1: aload_1
+         2: invokedynamic #31,  0             // InvokeDynamic #0:equals:(Lorg/abhi/java25featuedemo/alg_data_pattern_match/Address;Ljava/lang/Object;)Z
+         7: ireturn
+      LineNumberTable:
+        line 3: 0
+
+  public int houseNumber();
+    descriptor: ()I
+    flags: (0x0001) ACC_PUBLIC
+    Code:
+      stack=1, locals=1, args_size=1
+         0: aload_0
+         1: getfield      #7                  // Field houseNumber:I
+         4: ireturn
+      LineNumberTable:
+        line 3: 0
+
+  public java.lang.String street();
+    descriptor: ()Ljava/lang/String;
+    flags: (0x0001) ACC_PUBLIC
+    Code:
+      stack=1, locals=1, args_size=1
+         0: aload_0
+         1: getfield      #13                 // Field street:Ljava/lang/String;
+         4: areturn
+      LineNumberTable:
+        line 3: 0
+
+  public java.lang.String city();
+    descriptor: ()Ljava/lang/String;
+    flags: (0x0001) ACC_PUBLIC
+    Code:
+      stack=1, locals=1, args_size=1
+         0: aload_0
+         1: getfield      #17                 // Field city:Ljava/lang/String;
+         4: areturn
+      LineNumberTable:
+        line 3: 0
+
+  public java.lang.String country();
+    descriptor: ()Ljava/lang/String;
+    flags: (0x0001) ACC_PUBLIC
+    Code:
+      stack=1, locals=1, args_size=1
+         0: aload_0
+         1: getfield      #20                 // Field country:Ljava/lang/String;
+         4: areturn
+      LineNumberTable:
+        line 3: 0
+}
+SourceFile: "Address.java"
+Record:
+  int houseNumber;
+    descriptor: I
+
+  java.lang.String street;
+    descriptor: Ljava/lang/String;
+
+  java.lang.String city;
+    descriptor: Ljava/lang/String;
+
+  java.lang.String country;
+    descriptor: Ljava/lang/String;
+
+BootstrapMethods:
+  0: #52 REF_invokeStatic java/lang/runtime/ObjectMethods.bootstrap:(Ljava/lang/invoke/MethodHandles$Lookup;Ljava/lang/String;Ljava/lang/invoke/TypeDescriptor;Ljava/lang/Class;Ljava/lang/String;[Ljava/lang/invoke/MethodHandle;)Ljava/lang/Object;
+    Method arguments:
+      #8 org/abhi/java25featuedemo/alg_data_pattern_match/Address
+      #46 houseNumber;street;city;country
+      #48 REF_getField org/abhi/java25featuedemo/alg_data_pattern_match/Address.houseNumber:I
+      #49 REF_getField org/abhi/java25featuedemo/alg_data_pattern_match/Address.street:Ljava/lang/String;
+      #50 REF_getField org/abhi/java25featuedemo/alg_data_pattern_match/Address.city:Ljava/lang/String;
+      #51 REF_getField org/abhi/java25featuedemo/alg_data_pattern_match/Address.country:Ljava/lang/String;
+InnerClasses:
+  public static final #64= #60 of #62;    // Lookup=class java/lang/invoke/MethodHandles$Lookup of class java/lang/invoke/MethodHandles

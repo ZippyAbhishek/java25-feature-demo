@@ -96,6 +96,7 @@ public class Practice {
     //into windows or chunks. For example, in the code below, a list of strings is divided into groups of three using Gatherers
     //.windowFixed(3), enabling more efficient and organized processing of data in batches.
     public static void java22_gatherers() {
+        IO.println("------ Java ( : gatherers :) -------");
         List<List<String>> list = List.of("a", "b", "c", "d", "e", "f", "g", "h", "i", "j", "k")
                 .stream().gather(Gatherers.windowFixed(3)).toList();
 
